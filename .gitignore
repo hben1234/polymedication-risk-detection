@@ -1,0 +1,81 @@
+# --- Python & Jupyter (Indispensable) ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# --- Environnements Virtuels ---
+venv/
+.venv/
+env/
+.env
+
+# --- Données (Pour ne pas saturer GitHub) ---
+*.csv
+!data/medications-sample.csv
+*.feather
+*.parquet
+
+# --- Modèles entraînés ---
+models/
+*.pkl
+*.joblib
+
+# --- IDE & Système (Windows/VSCode) ---
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# --- Rapports générés ---
+*.html
+*.pdf
+plots/
+figures/
+
+# --- Logs ---
+*.log
+logs/
+
+# --- Distribution / packaging ---
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# --- Tests ---
+.coverage
+.coverage.*
+.pytest_cache/
+htmlcov/
+.tox/
+.nox/
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+
+# --- Documentation ---
+docs/_build/
+docs/build/
+
+# --- Temporary files ---
+*.tmp
+*.temp
+.cache/
